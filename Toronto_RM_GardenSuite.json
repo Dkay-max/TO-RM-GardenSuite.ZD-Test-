@@ -1,0 +1,19 @@
+{
+    "zone": "RM",
+    "city": "Toronto",
+    "use": "Garden Suite",
+    "lastUpdated": "2025-11-11",
+    "regulations": {
+        "maxHeight": "6.0 m",
+        "maxUnits": "1",
+        "lotCoverage": "40%",
+        "setbacks": {
+            "rear": "7.5 m",
+            "side": "1.5 m",
+            "main": "Align with primary dwelling"
+        },
+        "laneAccessRequired": true,
+        "maxFloorArea": "75 m²"
+    },
+    "notes": "Garden suites permitted in RM zones subject to compliance with parking, access, and tree protection bylaws."
+}
